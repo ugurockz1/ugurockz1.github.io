@@ -109,7 +109,7 @@ footer a { margin: 10px; }
     <li>Du kannst als <strong>Gast</strong> spielen. Name, E-Mail-Adresse oder Telefonnummer sind nicht nötig.</li>
     <li>Das Verbinden eines Kontos ist freiwillig und erfolgt auf der Anmeldeseite von <strong>Unity</strong>.</li>
     <li>Dein Spieler, sein Fortschritt und sein öffentliches Profil (Spitzname und Avatar) werden bei <strong>Unity Gaming Services</strong> gespeichert, das die Server des Spiels für uns betreibt.</li>
-    <li>Version 1.0 <strong>zeigt keine Werbung</strong>. Sie fragt nicht nach Tracking und greift nicht auf die Werbe-ID deines Geräts (IDFA) zu.</li>
+    <li>Das Spiel zeigt <strong>belohnte Werbung nur, wenn du sie ansehen möchtest</strong> (für Münzen oder einen XP-Boost). Die Werbung ist nicht personalisiert. Das Spiel teilt die Werbe-ID (IDFA) nur, wenn du es erlaubst.</li>
     <li>Das Spiel nutzt <strong>keinen Analyse- oder Absturzberichtsdienst</strong>.</li>
     <li>Es gibt <strong>keine In-App-Käufe</strong>. Münzen werden beim Spielen verdient und haben keinen Geldwert.</li>
     <li>Du kannst deinen Spieler und seine Daten jederzeit im Spiel löschen (Abschnitt 8).</li>
@@ -154,6 +154,10 @@ footer a { margin: 10px; }
           <td>Für jede Online-Partie, die zählen kann: ihre Spieler und die von jedem Spieler gemeldete Platzierung sowie tägliche Zählungen der Gegner, die du besiegt hast.</td>
           <td>Um nur echte Siege zwischen verbundenen Spielern zu zählen, jeden nur einmal, und die Bestenliste fair zu halten.</td>
           <td>Art. 6 Abs. 1 lit. f: unser Interesse an einer fairen, nicht manipulierbaren Bestenliste</td></tr>
+      <tr><td><strong>Belohnte Werbung</strong></td>
+          <td>Wenn du dich entscheidest, eine Werbung anzusehen: die gewünschte Belohnung, ein einmaliger Code für diese Werbung und Googles signierte Bestätigung, dass sie angesehen wurde (Zeitpunkt und Transaktionsnummer), gespeichert mit deiner Spieler-ID, sowie die Codes der bereits belohnten Werbungen.</td>
+          <td>Damit eine Belohnung nur für eine wirklich angesehene Werbung und nur einmal vergeben wird.</td>
+          <td>Art. 6 Abs. 1 lit. b</td></tr>
       <tr><td><strong>Löschvermerk</strong></td>
           <td>Nachdem du deine Daten gelöscht hast: deine Spieler-ID sowie Zeitpunkt und Fortschritt der Löschung.</td>
           <td>Damit eine noch laufende Anfrage deine Daten nach der Löschung nicht neu anlegen kann.</td>
@@ -167,8 +171,12 @@ footer a { margin: 10px; }
 <section>
   <h2>4. Werbung, Tracking und Analyse</h2>
   <ul>
-    <li><strong>Keine Werbung in Version 1.0.</strong> Die Werbesoftware von Google (Google Mobile Ads und die User Messaging Platform) ist in der App enthalten, wird in dieser Version aber nicht gestartet, daher sendet das Spiel nichts an Google. Falls in einem späteren Update Werbung hinzukommt, aktualisieren wir diese Erklärung vor der Veröffentlichung dieser Version und erklären deine Wahlmöglichkeiten, einschließlich einer Einwilligung, wo sie erforderlich ist.</li>
-    <li><strong>Kein Tracking.</strong> Das Spiel zeigt nicht Apples Abfrage zur App-Tracking-Transparenz, greift nicht auf die Werbe-ID (IDFA) zu und verknüpft deine Daten nicht zu Werbezwecken mit Daten anderer Unternehmen.</li>
+    <li><strong>Nur belohnte Werbung, nur auf deinen Wunsch.</strong> Das Spiel nutzt Google AdMob, um ein belohntes Werbevideo nur dann zu zeigen, wenn du tippst, um es für eine Belohnung anzusehen. Es gibt keine Bannerwerbung und keine Werbung, die das Spiel unterbricht.</li>
+    <li><strong>Nicht personalisiert, für Jugendliche geeignet.</strong> Jede Werbeanfrage bittet Google um nicht personalisierte Werbung mit für Jugendliche eingestuften Inhalten (PG) und Googles Behandlung für ein jugendliches Publikum. Jede Anfrage enthält außerdem Googles Signal zur eingeschränkten Datenverarbeitung, das Googles Nutzung der Daten nach den Datenschutzgesetzen US-amerikanischer Bundesstaaten einschränkt.</li>
+    <li><strong>Deine Einwilligung, wo das Gesetz sie verlangt.</strong> Im Europäischen Wirtschaftsraum, im Vereinigten Königreich und in der Schweiz wird vor der ersten Werbung Googles Einwilligungsabfrage gezeigt. Du kannst deine Auswahl jederzeit unter <span class="ui">EINSTELLUNGEN</span> › <span class="ui">WERBE-DATENSCHUTZ</span> ändern.</li>
+    <li><strong>Was Google bei einer Werbeanfrage oder -anzeige erhält.</strong> Googles Werbesoftware in der App sendet Google Informationen wie eine auf diese App oder diesen Entwickler beschränkte Kennung (nicht die Werbe-ID), deine IP-Adresse und einen daraus abgeleiteten ungefähren Standort, die gezeigten Werbungen und deine Interaktionen damit sowie Diagnose- und Leistungsdaten. Google nutzt sie, um Werbung auszuliefern, die Häufigkeit einer Werbung zu begrenzen, Werbung zu messen und Betrug zu verhindern, nach der <a href="https://policies.google.com/privacy">Datenschutzerklärung von Google</a> (siehe auch <a href="https://policies.google.com/technologies/partner-sites">wie Google Informationen aus Apps nutzt, die seine Dienste verwenden</a>).</li>
+    <li><strong>Prüfung, ob eine Werbung angesehen wurde.</strong> Nach einer Werbung sendet Google unserem Server eine signierte Bestätigung mit deiner Spieler-ID, dem einmaligen Code, dem Werbeblock, der Belohnung, dem Zeitpunkt und einer Transaktionsnummer. Sie läuft über eine kleine Weiterleitung, die wir auf Cloudflare Workers betreiben; diese übermittelt sie an unsere Server und speichert keine Kopie. Erst dann wird die Belohnung vergeben.</li>
+    <li><strong>Tracking nur mit deiner Erlaubnis.</strong> Vor der ersten Werbung, nach Googles Einwilligungsabfrage, wo sie gilt, fragt das Spiel nach Apples Erlaubnis zur App-Tracking-Transparenz. Wenn du es erlaubst, kann Google die Werbe-ID dieses Geräts (IDFA) nutzen, um die angesehene Werbung zu messen, ihre Häufigkeit zu begrenzen und Betrug zu verhindern; die Werbung bleibt nicht personalisiert. Wenn nicht, ist die Werbe-ID nicht verfügbar. Du kannst deine Antwort jederzeit in den iPhone-Einstellungen › Datenschutz &amp; Sicherheit › Tracking ändern. Wir verknüpfen deine Daten nie zu Werbezwecken mit Daten anderer Unternehmen.</li>
     <li><strong>Keine Analyse und keine Absturzberichte.</strong> Unity Analytics sowie Unitys Absturz- und Leistungsberichte sind im Spiel ausgeschaltet. Die in dieser Version enthaltene Software von Unity Gaming Services sendet keine Diagnose- oder Nutzungsmesswerte.</li>
   </ul>
 </section>
@@ -184,6 +192,10 @@ footer a { margin: 10px; }
     <li>Für andere Anfragen dazu schreibe an Unity: <a href="mailto:unity-player-login-privacy@unity3d.com">unity-player-login-privacy@unity3d.com</a>.</li>
     <li>Das Löschen deiner Daten in HydroRivals (Abschnitt 8) löscht dein Unity Player Account nicht.</li>
   </ul>
+  <h3>Google (belohnte Werbung)</h3>
+  <p>Google stellt die belohnte Werbung bereit und verarbeitet die in Abschnitt 4 beschriebenen Informationen nach seiner eigenen Datenschutzerklärung und seinen eigenen Bedingungen.</p>
+  <h3>Cloudflare (unser Auftragsverarbeiter)</h3>
+  <p>Cloudflare betreibt in unserem Auftrag die Weiterleitung, die Googles Werbebestätigungen an unsere Server übermittelt.</p>
   <h3>Andere Spieler</h3>
   <p>Andere Spieler sehen in Online-Partien deinen Spitznamen, Avatar, dein Boot und seine Farbe. Wenn du ein verbundenes Konto hast und Online-Partien gewinnst, kann jeder deinen Spitznamen, Avatar, Level und deine gezählten Siege in der Bestenliste sehen. Gäste erscheinen nie in der Bestenliste.</p>
   <p>Wir verkaufen deine personenbezogenen Daten nicht und geben sie nicht an Datenhändler oder Werbetreibende weiter.</p>
@@ -193,6 +205,7 @@ footer a { margin: 10px; }
   <h2>6. Internationale Übermittlungen</h2>
   <p>Der Auftragsverarbeitungsvertrag (Data Processing Addendum) von Unity ist Teil der Nutzungsbedingungen von Unity, unter denen wir Unity Gaming Services nutzen; Vertragspartner ist Unity Technologies SF (Vereinigte Staaten). Für Übermittlungen personenbezogener Daten außerhalb des Europäischen Wirtschaftsraums sieht dieser Vertrag die Standardvertragsklauseln der Europäischen Kommission (2021) vor, zusammen mit dem UK Addendum und den Schweizer Anpassungen. Du kannst ihn unter <a href="https://unity.com/legal/unity-data-processing-addendum-dpa">unity.com/legal/unity-data-processing-addendum-dpa</a> lesen.</p>
   <p>Laut der Liste der Unterauftragsverarbeiter von Unity laufen die vom Spiel genutzten Dienste auf der Google Cloud Platform, in einem oder mehreren dieser Länder: Australien, Belgien, Brasilien, Deutschland, Singapur, Taiwan und Vereinigte Staaten. Logz.io verarbeitet Dienstprotokolle von Lobby und Relay in Israel und den Vereinigten Staaten. Siehe <a href="https://unity.com/legal/subprocessors">unity.com/legal/subprocessors</a>.</p>
+  <p>Google und Cloudflare können Daten in den Vereinigten Staaten und in anderen Ländern nach ihren eigenen Bedingungen verarbeiten.</p>
 </section>
 
 <section>
@@ -211,6 +224,7 @@ footer a { margin: 10px; }
           <li>Lobby speichert deine Spieler-ID bis zu 30 Tage in seinen Dienstprotokollen.</li>
           <li>Cloud Code speichert personenbezogene Daten bis zu 30 Tage.</li>
         </ul></td></tr>
+      <tr><td>Daten zu belohnter Werbung</td><td>Solange dein Spieler existiert: die zuletzt bestätigten Werbungen (die letzten 64 und alle aus der letzten Stunde, höchstens 256) und die Codes belohnter Werbungen (höchstens 512). Auf deinem Gerät höchstens 64 Codes von Werbungen, deren Bestätigung noch aussteht.</td></tr>
       <tr><td>Löschvermerk</td><td>Wird automatisch 30 Tage, nachdem wir bestätigt haben, dass das Unity-Konto deines Spielers gelöscht wurde, gelöscht. Er enthält keine Fortschritts- oder Profildaten.</td></tr>
       <tr><td>Unity Player Account</td><td>Wird von Unity nach seinen eigenen Regeln gespeichert, bis du es löschst.</td></tr>
       <tr><td>Daten auf deinem Gerät</td><td>Bis du das Spiel löschst oder deine Daten im Spiel löschst.</td></tr>
@@ -248,7 +262,7 @@ footer a { margin: 10px; }
     <li>sie in einem übertragbaren Format zu erhalten (Art. 20);</li>
     <li>einer Verarbeitung auf Grundlage unserer berechtigten Interessen zu widersprechen (Art. 21).</li>
   </ul>
-  <p>Im Spiel kannst du deinen Spitznamen (einmal pro Tag) und deinen Avatar ändern, ohne verbundenes Konto spielen und deine Daten jederzeit löschen (Abschnitt 8). Für alle anderen Anfragen schreibe an <a href="mailto:hydrorivals@gmail.com">hydrorivals@gmail.com</a>.</p>
+  <p>Im Spiel kannst du deinen Spitznamen (einmal pro Tag) und deinen Avatar ändern, ohne verbundenes Konto spielen, deine Einwilligung zur Werbung unter <span class="ui">EINSTELLUNGEN</span> › <span class="ui">WERBE-DATENSCHUTZ</span> ändern und deine Daten jederzeit löschen (Abschnitt 8). Für alle anderen Anfragen schreibe an <a href="mailto:hydrorivals@gmail.com">hydrorivals@gmail.com</a>.</p>
   <p>Du hast außerdem das Recht, dich bei einer Aufsichtsbehörde zu beschweren (Art. 77). In Belgien ist dies die Datenschutzbehörde (Gegevensbeschermingsautoriteit / Autorité de protection des données): <a href="https://www.dataprotectionauthority.be">www.dataprotectionauthority.be</a>.</p>
 </section>
 
@@ -264,7 +278,7 @@ footer a { margin: 10px; }
 
 <section>
   <h2>12. Änderungen dieser Erklärung</h2>
-  <p>Wir aktualisieren diese Seite, wenn das Spiel die verarbeiteten Daten ändert, zum Beispiel bevor Werbung hinzukommt, und ändern das Datum oben.</p>
+  <p>Wir aktualisieren diese Seite, wenn das Spiel die verarbeiteten Daten ändert, zum Beispiel wenn sich die Art der Werbung ändert, und ändern das Datum oben.</p>
 </section>
 
 <section>

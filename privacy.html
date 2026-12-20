@@ -109,7 +109,7 @@ footer a { margin: 10px; }
     <li>You can play as a <strong>guest</strong>. No name, e-mail address or phone number is needed.</li>
     <li>Connecting an account is optional and happens on <strong>Unity's</strong> sign-in page.</li>
     <li>Your player, its progress and its public profile (nickname and avatar) are stored with <strong>Unity Gaming Services</strong>, which runs the game's servers for us.</li>
-    <li>Version 1.0 <strong>shows no ads</strong>. It does not ask to track you and does not access your device's advertising identifier (IDFA).</li>
+    <li>The game shows <strong>rewarded ads only when you choose to watch one</strong> (for coins or an XP boost). The ads are not personalised. The game shares the advertising identifier (IDFA) only if you allow it.</li>
     <li>The game uses <strong>no analytics or crash-reporting service</strong>.</li>
     <li>There are <strong>no in-app purchases</strong>. Coins are earned by playing and have no money value.</li>
     <li>You can delete your player and its data inside the game at any time (section 8).</li>
@@ -154,6 +154,10 @@ footer a { margin: 10px; }
           <td>For each online match that can count: its players and the place each player reported, and daily counts of the rivals you won against.</td>
           <td>To count only real wins between connected players, each once, and to keep the leaderboard fair.</td>
           <td>Art. 6(1)(f): our interest in a fair leaderboard that cannot be manipulated</td></tr>
+      <tr><td><strong>Rewarded ads</strong></td>
+          <td>When you choose to watch an ad: the reward you asked for, a one-off code for that ad, and Google's signed confirmation that the ad was watched (its time and a transaction number), kept with your Player ID, and the codes of the ads already rewarded.</td>
+          <td>To give a reward only for an ad really watched, and only once.</td>
+          <td>Art. 6(1)(b)</td></tr>
       <tr><td><strong>Deletion marker</strong></td>
           <td>After you delete your data: your Player ID and the time and progress of the deletion.</td>
           <td>So that a request still on its way cannot recreate your data after you deleted it.</td>
@@ -167,8 +171,12 @@ footer a { margin: 10px; }
 <section>
   <h2>4. Advertising, tracking and analytics</h2>
   <ul>
-    <li><strong>No ads in version 1.0.</strong> Google's ad software (Google Mobile Ads and its User Messaging Platform) is included in the app but is not started in this version, so the game sends nothing to Google. If ads are added in a future update, we will update this policy before that version is released and explain your choices, including consent where it is required.</li>
-    <li><strong>No tracking.</strong> The game does not show Apple's App Tracking Transparency prompt, does not access the advertising identifier (IDFA), and does not link your data with other companies' data for advertising.</li>
+    <li><strong>Rewarded ads only, only when you choose.</strong> The game uses Google AdMob to show a rewarded video ad only when you tap to watch one for a reward. There are no banner ads and no ads that interrupt play.</li>
+    <li><strong>Not personalised, suitable for teens.</strong> Every ad request asks Google for non-personalised ads, with content rated for teens (PG) and Google's treatment for teen audiences. Every request also carries Google's restricted data processing signal, which limits Google's use of the data under US state privacy laws.</li>
+    <li><strong>Your consent where the law requires it.</strong> In the European Economic Area, the United Kingdom and Switzerland, Google's consent message is shown before the first ad. You can change your choices at any time in <span class="ui">SETTINGS</span> › <span class="ui">AD PRIVACY</span>.</li>
+    <li><strong>What Google receives when an ad is requested or shown.</strong> Google's ad software in the app sends Google information such as an identifier limited to this app or developer (not the advertising identifier), your IP address and an approximate location derived from it, the ads shown and your interactions with them, and diagnostic and performance data. Google uses it to deliver ads, limit how often an ad is shown, measure ads and prevent fraud, under <a href="https://policies.google.com/privacy">Google's Privacy Policy</a> (see also <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps that use its services</a>).</li>
+    <li><strong>Checking that an ad was watched.</strong> After an ad, Google sends our server a signed confirmation with your Player ID, the one-off code, the ad unit, the reward, the time and a transaction number. It passes through a small relay we run on Cloudflare Workers, which forwards it to our servers and keeps no copy. Only then is the reward given.</li>
+    <li><strong>Tracking only with your permission.</strong> Before the first ad, after Google's consent message where it applies, the game asks Apple's App Tracking Transparency permission. If you allow it, Google may use this device's advertising identifier (IDFA) to measure the ads you watch, limit how often they appear and prevent fraud; the ads stay non-personalised. If you don't, the advertising identifier is not available. You can change your answer at any time in the iPhone's Settings › Privacy &amp; Security › Tracking. We never link your data with other companies' data for advertising.</li>
     <li><strong>No analytics or crash reports.</strong> Unity Analytics and Unity's crash and performance reporting are switched off in the game. The Unity Gaming Services software included in this version does not send diagnostics or usage metrics.</li>
   </ul>
 </section>
@@ -184,6 +192,10 @@ footer a { margin: 10px; }
     <li>For other requests about it, write to Unity at <a href="mailto:unity-player-login-privacy@unity3d.com">unity-player-login-privacy@unity3d.com</a>.</li>
     <li>Deleting your data in HydroRivals (section 8) does not delete your Unity Player Account.</li>
   </ul>
+  <h3>Google (rewarded ads)</h3>
+  <p>Google provides the rewarded ads and processes the information described in section 4 under its own privacy policy and terms.</p>
+  <h3>Cloudflare (our processor)</h3>
+  <p>Cloudflare runs the relay that forwards Google's ad confirmations to our servers, on our behalf.</p>
   <h3>Other players</h3>
   <p>Other players see your nickname, avatar, boat and colour in online matches. If you have a connected account and win online matches, everyone can see your nickname, avatar, level and counted wins on the leaderboard. Guests never appear on the leaderboard.</p>
   <p>We do not sell your personal data and do not share it with data brokers or advertisers.</p>
@@ -193,6 +205,7 @@ footer a { margin: 10px; }
   <h2>6. International transfers</h2>
   <p>Unity's Data Processing Addendum is part of Unity's Terms of Service, under which we use Unity Gaming Services; the contracting Unity company is Unity Technologies SF (United States). For transfers of personal data outside the European Economic Area, the addendum provides for the European Commission's Standard Contractual Clauses (2021), together with the UK Addendum and the Swiss adaptations. You can read it at <a href="https://unity.com/legal/unity-data-processing-addendum-dpa">unity.com/legal/unity-data-processing-addendum-dpa</a>.</p>
   <p>According to Unity's list of sub-processors, the services the game uses run on Google Cloud Platform, in one or more of these countries: Australia, Belgium, Brazil, Germany, Singapore, Taiwan and the United States. Logz.io processes Lobby and Relay service logs in Israel and the United States. See <a href="https://unity.com/legal/subprocessors">unity.com/legal/subprocessors</a>.</p>
+  <p>Google and Cloudflare may process data in the United States and in other countries under their own terms.</p>
 </section>
 
 <section>
@@ -211,6 +224,7 @@ footer a { margin: 10px; }
           <li>Lobby keeps your Player ID in its service logs for up to 30 days.</li>
           <li>Cloud Code keeps personal data for up to 30 days.</li>
         </ul></td></tr>
+      <tr><td>Rewarded ad records</td><td>As long as your player exists: the most recent verified ads (the last 64, and any from the last hour, at most 256) and the codes of rewarded ads (at most 512). On your device, at most 64 codes of ads still waiting for their confirmation.</td></tr>
       <tr><td>Deletion marker</td><td>Deleted automatically 30 days after we have confirmed that your player's Unity account has been deleted. It holds no progress or profile data.</td></tr>
       <tr><td>Unity Player Account</td><td>Kept by Unity under its own policy, until you delete it.</td></tr>
       <tr><td>Data on your device</td><td>Until you delete the game or delete your data in the game.</td></tr>
@@ -248,7 +262,7 @@ footer a { margin: 10px; }
     <li>receive it in a portable form (Art. 20);</li>
     <li>object to processing based on our legitimate interests (Art. 21).</li>
   </ul>
-  <p>Inside the game you can change your nickname (once a day) and avatar, play without connecting an account, and delete your data at any time (section 8). For any other request, write to <a href="mailto:hydrorivals@gmail.com">hydrorivals@gmail.com</a>.</p>
+  <p>Inside the game you can change your nickname (once a day) and avatar, play without connecting an account, change your ad consent choices in <span class="ui">SETTINGS</span> › <span class="ui">AD PRIVACY</span>, and delete your data at any time (section 8). For any other request, write to <a href="mailto:hydrorivals@gmail.com">hydrorivals@gmail.com</a>.</p>
   <p>You also have the right to lodge a complaint with a supervisory authority (Art. 77). In Belgium this is the Data Protection Authority (Gegevensbeschermingsautoriteit / Autorité de protection des données): <a href="https://www.dataprotectionauthority.be">www.dataprotectionauthority.be</a>.</p>
 </section>
 
@@ -264,7 +278,7 @@ footer a { margin: 10px; }
 
 <section>
   <h2>12. Changes to this policy</h2>
-  <p>We will update this page when the game changes the data it processes, for example before ads are added, and change the date at the top.</p>
+  <p>We will update this page when the game changes the data it processes, for example when the way ads are shown changes, and change the date at the top.</p>
 </section>
 
 <section>

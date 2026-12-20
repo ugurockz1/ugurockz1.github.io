@@ -109,7 +109,7 @@ footer a { margin: 10px; }
     <li><strong>Misafir</strong> olarak oynayabilirsin. Ad, e-posta adresi veya telefon numarası gerekmez.</li>
     <li>Hesap bağlamak isteğe bağlıdır ve <strong>Unity</strong>'nin giriş sayfasında yapılır.</li>
     <li>Oyuncun, ilerlemesi ve herkese açık profili (takma ad ve avatar), oyunun sunucularını bizim için işleten <strong>Unity Gaming Services</strong>'te saklanır.</li>
-    <li>1.0 sürümü <strong>reklam göstermez</strong>. Seni izlemek için izin istemez ve cihazının reklam kimliğine (IDFA) erişmez.</li>
+    <li>Oyun <strong>ödüllü reklamları yalnızca sen izlemeyi seçtiğinde</strong> gösterir (coin veya XP takviyesi için). Reklamlar kişiselleştirilmez. Oyun reklam kimliğini (IDFA) yalnızca sen izin verirsen paylaşır.</li>
     <li>Oyun <strong>hiçbir analiz veya çökme raporlama hizmeti kullanmaz</strong>.</li>
     <li><strong>Uygulama içi satın alma yoktur</strong>. Coin'ler oynayarak kazanılır ve parasal değeri yoktur.</li>
     <li>Oyuncunu ve verilerini oyun içinden istediğin zaman silebilirsin (8. bölüm).</li>
@@ -154,6 +154,10 @@ footer a { margin: 10px; }
           <td>Sayılabilecek her çevrim içi maç için: oyuncuları ve her oyuncunun bildirdiği sıra, ayrıca yendiğin rakiplerin günlük sayıları.</td>
           <td>Yalnızca bağlı oyuncular arasındaki gerçek galibiyetleri, her birini bir kez saymak ve liderlik tablosunu adil tutmak için.</td>
           <td>Md. 6(1)(f): manipüle edilemeyen adil bir liderlik tablosuna olan menfaatimiz</td></tr>
+      <tr><td><strong>Ödüllü reklamlar</strong></td>
+          <td>Bir reklamı izlemeyi seçtiğinde: istediğin ödül, o reklam için tek kullanımlık bir kod ve Google'ın reklamın izlendiğine dair imzalı onayı (zamanı ve işlem numarası); oyuncu numaranla birlikte saklanır. Ayrıca ödülü verilmiş reklamların kodları.</td>
+          <td>Ödülü yalnızca gerçekten izlenmiş bir reklam için ve yalnızca bir kez vermek için.</td>
+          <td>Md. 6(1)(b)</td></tr>
       <tr><td><strong>Silme işareti</strong></td>
           <td>Verilerini sildikten sonra: oyuncu numaran ile silmenin zamanı ve ilerleyişi.</td>
           <td>Hâlâ yolda olan bir isteğin, verilerini sildikten sonra yeniden oluşturamaması için.</td>
@@ -167,8 +171,12 @@ footer a { margin: 10px; }
 <section>
   <h2>4. Reklam, izleme ve analiz</h2>
   <ul>
-    <li><strong>1.0 sürümünde reklam yoktur.</strong> Google'ın reklam yazılımı (Google Mobile Ads ve User Messaging Platform) uygulamada bulunur ama bu sürümde başlatılmaz; bu nedenle oyun Google'a hiçbir şey göndermez. Gelecekteki bir güncellemede reklam eklenirse, o sürüm yayımlanmadan önce bu politikayı güncelleyecek ve gerekli olduğu yerde onay dahil seçeneklerini açıklayacağız.</li>
-    <li><strong>İzleme yoktur.</strong> Oyun Apple'ın Uygulama İzleme Şeffaflığı iznini göstermez, reklam kimliğine (IDFA) erişmez ve verilerini reklam amacıyla başka şirketlerin verileriyle ilişkilendirmez.</li>
+    <li><strong>Yalnızca ödüllü reklam, yalnızca sen seçtiğinde.</strong> Oyun, Google AdMob ile yalnızca bir ödül için izlemek üzere dokunduğunda ödüllü bir video reklam gösterir. Banner reklam ve oyunu kesen reklam yoktur.</li>
+    <li><strong>Kişiselleştirilmemiş, gençlere uygun.</strong> Her reklam isteği Google'dan kişiselleştirilmemiş reklam, gençlere uygun içerik (PG) ve Google'ın genç kitleye yönelik işlemini ister. Her istek ayrıca Google'ın kısıtlı veri işleme sinyalini taşır; bu, ABD eyaletlerinin gizlilik yasalarına göre Google'ın verileri kullanmasını sınırlar.</li>
+    <li><strong>Yasanın gerektirdiği yerde onayın.</strong> Avrupa Ekonomik Alanı'nda, Birleşik Krallık'ta ve İsviçre'de ilk reklamdan önce Google'ın onay mesajı gösterilir. Tercihlerini istediğin zaman <span class="ui">AYARLAR</span> › <span class="ui">REKLAM GİZLİLİĞİ</span> bölümünden değiştirebilirsin.</li>
+    <li><strong>Bir reklam istendiğinde veya gösterildiğinde Google'ın aldıkları.</strong> Uygulamadaki Google reklam yazılımı Google'a; bu uygulama veya geliştiriciyle sınırlı bir kimlik (reklam kimliği değil), IP adresin ve ondan türetilen yaklaşık konum, gösterilen reklamlar ve onlarla etkileşimlerin, tanılama ve performans verileri gibi bilgiler gönderir. Google bunları reklam sunmak, bir reklamın ne sıklıkla gösterileceğini sınırlamak, reklamları ölçmek ve dolandırıcılığı önlemek için <a href="https://policies.google.com/privacy">Google Gizlilik Politikası</a>'na göre kullanır (ayrıca bkz. <a href="https://policies.google.com/technologies/partner-sites">Google'ın, hizmetlerini kullanan uygulamalardan gelen bilgileri nasıl kullandığı</a>).</li>
+    <li><strong>Reklamın izlendiğinin kontrolü.</strong> Bir reklamdan sonra Google, sunucumuza oyuncu numaranı, tek kullanımlık kodu, reklam birimini, ödülü, zamanı ve bir işlem numarasını içeren imzalı bir onay gönderir. Bu onay, Cloudflare Workers üzerinde çalıştırdığımız küçük bir aktarıcıdan geçer; aktarıcı onu sunucularımıza iletir ve kopyasını tutmaz. Ödül ancak bundan sonra verilir.</li>
+    <li><strong>İzleme yalnızca iznin varsa.</strong> İlk reklamdan önce, geçerli olduğu yerde Google'ın onay mesajından sonra, oyun Apple'ın Uygulama İzleme Şeffaflığı iznini ister. İzin verirsen Google bu cihazın reklam kimliğini (IDFA) izlediğin reklamları ölçmek, ne sıklıkla gösterildiklerini sınırlamak ve dolandırıcılığı önlemek için kullanabilir; reklamlar yine kişiselleştirilmez. İzin vermezsen reklam kimliğine erişilemez. Cevabını istediğin zaman iPhone'un Ayarlar › Gizlilik ve Güvenlik › İzleme bölümünden değiştirebilirsin. Verilerini reklam amacıyla başka şirketlerin verileriyle asla ilişkilendirmeyiz.</li>
     <li><strong>Analiz ve çökme raporu yoktur.</strong> Unity Analytics ile Unity'nin çökme ve performans raporlaması oyunda kapalıdır. Bu sürümdeki Unity Gaming Services yazılımı tanılama veya kullanım ölçümü göndermez.</li>
   </ul>
 </section>
@@ -184,6 +192,10 @@ footer a { margin: 10px; }
     <li>Bununla ilgili diğer talepler için Unity'ye yaz: <a href="mailto:unity-player-login-privacy@unity3d.com">unity-player-login-privacy@unity3d.com</a>.</li>
     <li>HydroRivals'taki verilerini silmek (8. bölüm) Unity Player Account'unu silmez.</li>
   </ul>
+  <h3>Google (ödüllü reklamlar)</h3>
+  <p>Google ödüllü reklamları sağlar ve 4. bölümde anlatılan bilgileri kendi gizlilik politikası ve şartlarına göre işler.</p>
+  <h3>Cloudflare (veri işleyenimiz)</h3>
+  <p>Cloudflare, Google'ın reklam onaylarını sunucularımıza ileten aktarıcıyı bizim adımıza çalıştırır.</p>
   <h3>Diğer oyuncular</h3>
   <p>Diğer oyuncular çevrim içi maçlarda takma adını, avatarını, tekneni ve rengini görür. Bağlı bir hesabın varsa ve çevrim içi maç kazanırsan, herkes liderlik tablosunda takma adını, avatarını, seviyeni ve sayılan galibiyetlerini görebilir. Misafirler liderlik tablosunda hiçbir zaman görünmez.</p>
   <p>Kişisel verilerini satmayız ve veri simsarlarıyla veya reklamverenlerle paylaşmayız.</p>
@@ -193,6 +205,7 @@ footer a { margin: 10px; }
   <h2>6. Uluslararası aktarımlar</h2>
   <p>Unity'nin Veri İşleme Eki (Data Processing Addendum), Unity Gaming Services'i kullandığımız Unity Hizmet Şartları'nın bir parçasıdır; sözleşme tarafı Unity şirketi Unity Technologies SF'dir (Amerika Birleşik Devletleri). Kişisel verilerin Avrupa Ekonomik Alanı dışına aktarımları için bu ek, Avrupa Komisyonu'nun Standart Sözleşme Maddelerini (2021), İngiltere Eki ve İsviçre uyarlamalarıyla birlikte öngörür. Metni <a href="https://unity.com/legal/unity-data-processing-addendum-dpa">unity.com/legal/unity-data-processing-addendum-dpa</a> adresinde okuyabilirsin.</p>
   <p>Unity'nin alt işleyenler listesine göre oyunun kullandığı hizmetler Google Cloud Platform üzerinde, şu ülkelerin bir veya birkaçında çalışır: Avustralya, Belçika, Brezilya, Almanya, Singapur, Tayvan ve Amerika Birleşik Devletleri. Logz.io, Lobby ve Relay hizmet kayıtlarını İsrail'de ve Amerika Birleşik Devletleri'nde işler. Bkz. <a href="https://unity.com/legal/subprocessors">unity.com/legal/subprocessors</a>.</p>
+  <p>Google ve Cloudflare verileri kendi şartlarına göre Amerika Birleşik Devletleri'nde ve başka ülkelerde işleyebilir.</p>
 </section>
 
 <section>
@@ -211,6 +224,7 @@ footer a { margin: 10px; }
           <li>Lobby, oyuncu numaranı hizmet kayıtlarında en fazla 30 gün saklar.</li>
           <li>Cloud Code kişisel verileri en fazla 30 gün saklar.</li>
         </ul></td></tr>
+      <tr><td>Ödüllü reklam kayıtları</td><td>Oyuncun var olduğu sürece: en son onaylanan reklamlar (son 64'ü ve son bir saattekilerin tümü, en fazla 256) ve ödülü verilmiş reklamların kodları (en fazla 512). Cihazında, onayı beklenen en fazla 64 reklam kodu.</td></tr>
       <tr><td>Silme işareti</td><td>Oyuncunun Unity hesabının silindiğini doğruladıktan 30 gün sonra otomatik olarak silinir. İlerleme veya profil verisi içermez.</td></tr>
       <tr><td>Unity Player Account</td><td>Sen silene kadar Unity tarafından kendi politikasına göre saklanır.</td></tr>
       <tr><td>Cihazındaki veriler</td><td>Oyunu silene veya verilerini oyun içinden silene kadar.</td></tr>
@@ -248,7 +262,7 @@ footer a { margin: 10px; }
     <li>taşınabilir bir biçimde almak (md. 20);</li>
     <li>meşru menfaatlerimize dayanan işlemeye itiraz etmek (md. 21).</li>
   </ul>
-  <p>Oyun içinde takma adını (günde bir kez) ve avatarını değiştirebilir, hesap bağlamadan oynayabilir ve verilerini istediğin zaman silebilirsin (8. bölüm). Diğer tüm talepler için <a href="mailto:hydrorivals@gmail.com">hydrorivals@gmail.com</a> adresine yaz.</p>
+  <p>Oyun içinde takma adını (günde bir kez) ve avatarını değiştirebilir, hesap bağlamadan oynayabilir, reklam onayı tercihlerini <span class="ui">AYARLAR</span> › <span class="ui">REKLAM GİZLİLİĞİ</span> bölümünden değiştirebilir ve verilerini istediğin zaman silebilirsin (8. bölüm). Diğer tüm talepler için <a href="mailto:hydrorivals@gmail.com">hydrorivals@gmail.com</a> adresine yaz.</p>
   <p>Bir denetim makamına şikâyette bulunma hakkın da vardır (md. 77). Belçika'da bu makam Veri Koruma Otoritesi'dir (Gegevensbeschermingsautoriteit / Autorité de protection des données): <a href="https://www.dataprotectionauthority.be">www.dataprotectionauthority.be</a>.</p>
 </section>
 
@@ -264,7 +278,7 @@ footer a { margin: 10px; }
 
 <section>
   <h2>12. Bu politikadaki değişiklikler</h2>
-  <p>Oyun işlediği verileri değiştirdiğinde, örneğin reklam eklenmeden önce, bu sayfayı güncelleriz ve en üstteki tarihi değiştiririz.</p>
+  <p>Oyun işlediği verileri değiştirdiğinde, örneğin reklamların gösterilme biçimi değiştiğinde, bu sayfayı güncelleriz ve en üstteki tarihi değiştiririz.</p>
 </section>
 
 <section>

@@ -109,7 +109,7 @@ footer a { margin: 10px; }
     <li>Je kunt als <strong>gast</strong> spelen. Een naam, e-mailadres of telefoonnummer is niet nodig.</li>
     <li>Een account koppelen is vrijwillig en gebeurt op de aanmeldpagina van <strong>Unity</strong>.</li>
     <li>Je speler, zijn voortgang en zijn openbare profiel (bijnaam en avatar) worden bewaard bij <strong>Unity Gaming Services</strong>, dat de servers van het spel voor ons beheert.</li>
-    <li>Versie 1.0 <strong>toont geen advertenties</strong>. Ze vraagt niet om je te volgen en gebruikt de advertentie-ID van je toestel (IDFA) niet.</li>
+    <li>Het spel toont <strong>beloonde advertenties alleen als jij ervoor kiest er een te bekijken</strong> (voor munten of een XP-boost). De advertenties zijn niet gepersonaliseerd. Het spel deelt de advertentie-ID (IDFA) alleen als jij dat toestaat.</li>
     <li>Het spel gebruikt <strong>geen analyse- of crashrapportagedienst</strong>.</li>
     <li>Er zijn <strong>geen in-app-aankopen</strong>. Munten verdien je door te spelen en ze hebben geen geldwaarde.</li>
     <li>Je kunt je speler en zijn gegevens op elk moment in het spel verwijderen (sectie 8).</li>
@@ -154,6 +154,10 @@ footer a { margin: 10px; }
           <td>Voor elke online wedstrijd die kan meetellen: de spelers en de plaats die elke speler doorgaf, en dagelijkse tellingen van de tegenstanders die je hebt verslagen.</td>
           <td>Om alleen echte overwinningen tussen gekoppelde spelers te tellen, elk één keer, en het klassement eerlijk te houden.</td>
           <td>Art. 6, lid 1, f: ons belang bij een eerlijk klassement dat niet kan worden gemanipuleerd</td></tr>
+      <tr><td><strong>Beloonde advertenties</strong></td>
+          <td>Als je ervoor kiest een advertentie te bekijken: de gevraagde beloning, een eenmalige code voor die advertentie en Googles ondertekende bevestiging dat ze bekeken is (tijdstip en transactienummer), bewaard met je speler-ID, en de codes van de al beloonde advertenties.</td>
+          <td>Om een beloning alleen te geven voor een echt bekeken advertentie, en maar één keer.</td>
+          <td>Art. 6, lid 1, b</td></tr>
       <tr><td><strong>Verwijderingsmarkering</strong></td>
           <td>Nadat je je gegevens hebt verwijderd: je speler-ID en het tijdstip en de voortgang van de verwijdering.</td>
           <td>Zodat een verzoek dat nog onderweg is je gegevens na de verwijdering niet opnieuw kan aanmaken.</td>
@@ -167,8 +171,12 @@ footer a { margin: 10px; }
 <section>
   <h2>4. Advertenties, tracking en analyse</h2>
   <ul>
-    <li><strong>Geen advertenties in versie 1.0.</strong> De advertentiesoftware van Google (Google Mobile Ads en het bijbehorende User Messaging Platform) zit in de app, maar wordt in deze versie niet gestart; het spel stuurt dus niets naar Google. Als in een latere update advertenties worden toegevoegd, passen we dit beleid aan vóór die versie verschijnt en leggen we je keuzes uit, inclusief toestemming waar die nodig is.</li>
-    <li><strong>Geen tracking.</strong> Het spel toont Apples vraag over App Tracking Transparency niet, gebruikt de advertentie-ID (IDFA) niet en koppelt je gegevens niet aan gegevens van andere bedrijven voor advertenties.</li>
+    <li><strong>Alleen beloonde advertenties, alleen als jij dat kiest.</strong> Het spel gebruikt Google AdMob om een beloonde videoadvertentie alleen te tonen wanneer je tikt om er een te bekijken voor een beloning. Er zijn geen banneradvertenties en geen advertenties die het spel onderbreken.</li>
+    <li><strong>Niet gepersonaliseerd, geschikt voor tieners.</strong> Elke advertentieaanvraag vraagt Google om niet-gepersonaliseerde advertenties, met inhoud geschikt voor tieners (PG) en Googles behandeling voor een tienerpubliek. Elke aanvraag bevat ook Googles signaal voor beperkte gegevensverwerking, dat Googles gebruik van de gegevens beperkt onder de privacywetten van Amerikaanse staten.</li>
+    <li><strong>Je toestemming waar de wet dat vereist.</strong> In de Europese Economische Ruimte, het Verenigd Koninkrijk en Zwitserland wordt vóór de eerste advertentie Googles toestemmingsvraag getoond. Je kunt je keuzes op elk moment wijzigen via <span class="ui">INSTELLINGEN</span> › <span class="ui">RECLAMEPRIVACY</span>.</li>
+    <li><strong>Wat Google ontvangt bij een advertentieaanvraag of -weergave.</strong> Googles advertentiesoftware in de app stuurt Google informatie zoals een code die beperkt is tot deze app of ontwikkelaar (niet de advertentie-ID), je IP-adres en een daarvan afgeleide globale locatie, de getoonde advertenties en je interacties ermee, en diagnose- en prestatiegegevens. Google gebruikt die om advertenties te leveren, te beperken hoe vaak een advertentie wordt getoond, advertenties te meten en fraude te voorkomen, volgens het <a href="https://policies.google.com/privacy">privacybeleid van Google</a> (zie ook <a href="https://policies.google.com/technologies/partner-sites">hoe Google informatie gebruikt van apps die zijn diensten gebruiken</a>).</li>
+    <li><strong>Controle dat een advertentie bekeken is.</strong> Na een advertentie stuurt Google onze server een ondertekende bevestiging met je speler-ID, de eenmalige code, het advertentieblok, de beloning, het tijdstip en een transactienummer. Ze gaat via een kleine doorgifte die wij op Cloudflare Workers beheren; die stuurt haar door naar onze servers en bewaart geen kopie. Pas dan wordt de beloning gegeven.</li>
+    <li><strong>Tracking alleen met je toestemming.</strong> Vóór de eerste advertentie, na Googles toestemmingsvraag waar die geldt, vraagt het spel Apples toestemming voor App Tracking Transparency. Als je die geeft, kan Google de advertentie-ID van dit toestel (IDFA) gebruiken om de bekeken advertenties te meten, te beperken hoe vaak ze verschijnen en fraude te voorkomen; de advertenties blijven niet gepersonaliseerd. Zo niet, dan is de advertentie-ID niet beschikbaar. Je kunt je antwoord op elk moment wijzigen in de iPhone-instellingen › Privacy en beveiliging › Tracking. Wij koppelen je gegevens nooit aan gegevens van andere bedrijven voor advertenties.</li>
     <li><strong>Geen analyse of crashrapporten.</strong> Unity Analytics en de crash- en prestatierapportage van Unity zijn in het spel uitgeschakeld. De software van Unity Gaming Services in deze versie verstuurt geen diagnose- of gebruiksmetingen.</li>
   </ul>
 </section>
@@ -184,6 +192,10 @@ footer a { margin: 10px; }
     <li>Voor andere verzoeken daarover schrijf je naar Unity: <a href="mailto:unity-player-login-privacy@unity3d.com">unity-player-login-privacy@unity3d.com</a>.</li>
     <li>Het verwijderen van je gegevens in HydroRivals (sectie 8) verwijdert je Unity Player Account niet.</li>
   </ul>
+  <h3>Google (beloonde advertenties)</h3>
+  <p>Google levert de beloonde advertenties en verwerkt de informatie uit sectie 4 volgens zijn eigen privacybeleid en voorwaarden.</p>
+  <h3>Cloudflare (onze verwerker)</h3>
+  <p>Cloudflare beheert in onze opdracht de doorgifte die Googles advertentiebevestigingen naar onze servers stuurt.</p>
   <h3>Andere spelers</h3>
   <p>Andere spelers zien in online wedstrijden je bijnaam, avatar, boot en kleur. Als je een gekoppeld account hebt en online wedstrijden wint, kan iedereen je bijnaam, avatar, niveau en getelde overwinningen in het klassement zien. Gasten verschijnen nooit in het klassement.</p>
   <p>Wij verkopen je persoonsgegevens niet en delen ze niet met datahandelaren of adverteerders.</p>
@@ -193,6 +205,7 @@ footer a { margin: 10px; }
   <h2>6. Internationale doorgiften</h2>
   <p>De verwerkersovereenkomst (Data Processing Addendum) van Unity maakt deel uit van de gebruiksvoorwaarden van Unity, waaronder wij Unity Gaming Services gebruiken; de contractpartij is Unity Technologies SF (Verenigde Staten). Voor doorgiften van persoonsgegevens buiten de Europese Economische Ruimte voorziet die overeenkomst in de modelcontractbepalingen van de Europese Commissie (2021), samen met het UK Addendum en de Zwitserse aanpassingen. Je kunt haar lezen op <a href="https://unity.com/legal/unity-data-processing-addendum-dpa">unity.com/legal/unity-data-processing-addendum-dpa</a>.</p>
   <p>Volgens de lijst van subverwerkers van Unity draaien de diensten die het spel gebruikt op Google Cloud Platform, in een of meer van deze landen: Australië, België, Brazilië, Duitsland, Singapore, Taiwan en de Verenigde Staten. Logz.io verwerkt servicelogboeken van Lobby en Relay in Israël en de Verenigde Staten. Zie <a href="https://unity.com/legal/subprocessors">unity.com/legal/subprocessors</a>.</p>
+  <p>Google en Cloudflare kunnen gegevens verwerken in de Verenigde Staten en in andere landen volgens hun eigen voorwaarden.</p>
 </section>
 
 <section>
@@ -211,6 +224,7 @@ footer a { margin: 10px; }
           <li>Lobby bewaart je speler-ID tot 30 dagen in zijn servicelogboeken.</li>
           <li>Cloud Code bewaart persoonsgegevens tot 30 dagen.</li>
         </ul></td></tr>
+      <tr><td>Gegevens over beloonde advertenties</td><td>Zolang je speler bestaat: de laatst bevestigde advertenties (de laatste 64, en alle van het laatste uur, hoogstens 256) en de codes van beloonde advertenties (hoogstens 512). Op je toestel hoogstens 64 codes van advertenties die nog op hun bevestiging wachten.</td></tr>
       <tr><td>Verwijderingsmarkering</td><td>Wordt automatisch verwijderd 30 dagen nadat we hebben bevestigd dat het Unity-account van je speler is verwijderd. Ze bevat geen voortgangs- of profielgegevens.</td></tr>
       <tr><td>Unity Player Account</td><td>Door Unity bewaard volgens zijn eigen beleid, tot je het verwijdert.</td></tr>
       <tr><td>Gegevens op je toestel</td><td>Tot je het spel verwijdert of je gegevens in het spel verwijdert.</td></tr>
@@ -248,7 +262,7 @@ footer a { margin: 10px; }
     <li>ze in een overdraagbare vorm te ontvangen (art. 20);</li>
     <li>bezwaar te maken tegen verwerking op basis van onze gerechtvaardigde belangen (art. 21).</li>
   </ul>
-  <p>In het spel kun je je bijnaam (één keer per dag) en je avatar wijzigen, spelen zonder account te koppelen en je gegevens op elk moment verwijderen (sectie 8). Voor elk ander verzoek schrijf je naar <a href="mailto:hydrorivals@gmail.com">hydrorivals@gmail.com</a>.</p>
+  <p>In het spel kun je je bijnaam (één keer per dag) en je avatar wijzigen, spelen zonder account te koppelen, je toestemming voor advertenties wijzigen via <span class="ui">INSTELLINGEN</span> › <span class="ui">RECLAMEPRIVACY</span> en je gegevens op elk moment verwijderen (sectie 8). Voor elk ander verzoek schrijf je naar <a href="mailto:hydrorivals@gmail.com">hydrorivals@gmail.com</a>.</p>
   <p>Je hebt ook het recht een klacht in te dienen bij een toezichthoudende autoriteit (art. 77). In België is dat de Gegevensbeschermingsautoriteit (Autorité de protection des données): <a href="https://www.dataprotectionauthority.be">www.dataprotectionauthority.be</a>.</p>
 </section>
 
@@ -264,7 +278,7 @@ footer a { margin: 10px; }
 
 <section>
   <h2>12. Wijzigingen in dit beleid</h2>
-  <p>We werken deze pagina bij wanneer het spel de gegevens die het verwerkt wijzigt, bijvoorbeeld voordat advertenties worden toegevoegd, en passen de datum bovenaan aan.</p>
+  <p>We werken deze pagina bij wanneer het spel de gegevens die het verwerkt wijzigt, bijvoorbeeld wanneer de manier waarop advertenties worden getoond verandert, en passen de datum bovenaan aan.</p>
 </section>
 
 <section>

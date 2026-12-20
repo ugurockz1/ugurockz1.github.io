@@ -109,7 +109,7 @@ footer a { margin: 10px; }
     <li>Tu peux jouer en tant qu'<strong>invité</strong>. Aucun nom, adresse e-mail ou numéro de téléphone n'est nécessaire.</li>
     <li>Connecter un compte est facultatif et se fait sur la page de connexion d'<strong>Unity</strong>.</li>
     <li>Ton joueur, sa progression et son profil public (pseudo et avatar) sont conservés chez <strong>Unity Gaming Services</strong>, qui gère les serveurs du jeu pour nous.</li>
-    <li>La version 1.0 <strong>n'affiche aucune publicité</strong>. Elle ne demande pas à te suivre et n'accède pas à l'identifiant publicitaire de ton appareil (IDFA).</li>
+    <li>Le jeu affiche <strong>des publicités récompensées uniquement si tu choisis d'en regarder une</strong> (pour des pièces ou un boost d'XP). Les publicités ne sont pas personnalisées. Le jeu ne partage l'identifiant publicitaire (IDFA) que si tu l'autorises.</li>
     <li>Le jeu n'utilise <strong>aucun service d'analyse ni de rapport de plantage</strong>.</li>
     <li>Il n'y a <strong>aucun achat intégré</strong>. Les pièces se gagnent en jouant et n'ont aucune valeur monétaire.</li>
     <li>Tu peux supprimer ton joueur et ses données dans le jeu à tout moment (section 8).</li>
@@ -154,6 +154,10 @@ footer a { margin: 10px; }
           <td>Pour chaque partie en ligne pouvant compter : ses joueurs et la place déclarée par chacun, ainsi que le nombre quotidien d'adversaires que tu as battus.</td>
           <td>Pour ne compter que de vraies victoires entre joueurs connectés, chacune une seule fois, et garder un classement équitable.</td>
           <td>Art. 6, par. 1, f) : notre intérêt à un classement équitable qui ne peut pas être manipulé</td></tr>
+      <tr><td><strong>Publicités récompensées</strong></td>
+          <td>Quand tu choisis de regarder une publicité : la récompense demandée, un code unique pour cette publicité et la confirmation signée de Google qu'elle a été regardée (son heure et un numéro de transaction), conservés avec ton ID joueur, ainsi que les codes des publicités déjà récompensées.</td>
+          <td>Pour ne donner une récompense que pour une publicité vraiment regardée, et une seule fois.</td>
+          <td>Art. 6, par. 1, b)</td></tr>
       <tr><td><strong>Marqueur de suppression</strong></td>
           <td>Après la suppression de tes données : ton ID joueur, ainsi que la date et l'avancement de la suppression.</td>
           <td>Pour qu'une requête encore en cours ne puisse pas recréer tes données après leur suppression.</td>
@@ -167,8 +171,12 @@ footer a { margin: 10px; }
 <section>
   <h2>4. Publicité, suivi et analyse</h2>
   <ul>
-    <li><strong>Aucune publicité dans la version 1.0.</strong> Le logiciel publicitaire de Google (Google Mobile Ads et sa User Messaging Platform) est inclus dans l'app mais n'est pas lancé dans cette version ; le jeu n'envoie donc rien à Google. Si de la publicité est ajoutée dans une mise à jour future, nous mettrons à jour cette politique avant la sortie de cette version et expliquerons tes choix, y compris le consentement lorsqu'il est requis.</li>
-    <li><strong>Aucun suivi.</strong> Le jeu n'affiche pas la demande de transparence du suivi des apps d'Apple, n'accède pas à l'identifiant publicitaire (IDFA) et ne relie pas tes données à celles d'autres entreprises à des fins publicitaires.</li>
+    <li><strong>Uniquement des publicités récompensées, uniquement si tu le choisis.</strong> Le jeu utilise Google AdMob pour afficher une vidéo publicitaire récompensée seulement quand tu touches pour en regarder une contre une récompense. Il n'y a ni bannières ni publicités qui interrompent le jeu.</li>
+    <li><strong>Non personnalisées, adaptées aux adolescents.</strong> Chaque demande de publicité demande à Google des publicités non personnalisées, au contenu classé pour les adolescents (PG), avec le traitement de Google pour un public adolescent. Chaque demande porte aussi le signal de traitement restreint des données de Google, qui limite l'utilisation des données par Google selon les lois sur la vie privée des États américains.</li>
+    <li><strong>Ton consentement lorsque la loi l'exige.</strong> Dans l'Espace économique européen, au Royaume-Uni et en Suisse, le message de consentement de Google s'affiche avant la première publicité. Tu peux modifier tes choix à tout moment dans <span class="ui">PARAMÈTRES</span> › <span class="ui">CONFIDENTIALITÉ PUB</span>.</li>
+    <li><strong>Ce que Google reçoit lorsqu'une publicité est demandée ou affichée.</strong> Le logiciel publicitaire de Google dans l'app envoie à Google des informations comme un identifiant limité à cette app ou à ce développeur (pas l'identifiant publicitaire), ton adresse IP et une position approximative qui en est déduite, les publicités affichées et tes interactions avec elles, ainsi que des données de diagnostic et de performances. Google les utilise pour diffuser les publicités, limiter la fréquence d'une publicité, mesurer les publicités et lutter contre la fraude, selon les <a href="https://policies.google.com/privacy">règles de confidentialité de Google</a> (voir aussi <a href="https://policies.google.com/technologies/partner-sites">comment Google utilise les informations des apps qui utilisent ses services</a>).</li>
+    <li><strong>La vérification qu'une publicité a été regardée.</strong> Après une publicité, Google envoie à notre serveur une confirmation signée avec ton ID joueur, le code unique, le bloc d'annonces, la récompense, l'heure et un numéro de transaction. Elle passe par un petit relais que nous exploitons sur Cloudflare Workers, qui la transmet à nos serveurs et n'en garde aucune copie. C'est seulement ensuite que la récompense est donnée.</li>
+    <li><strong>Le suivi uniquement avec ton autorisation.</strong> Avant la première publicité, après le message de consentement de Google là où il s'applique, le jeu demande l'autorisation de transparence du suivi des apps d'Apple. Si tu l'autorises, Google peut utiliser l'identifiant publicitaire de cet appareil (IDFA) pour mesurer les publicités regardées, limiter leur fréquence et lutter contre la fraude ; les publicités restent non personnalisées. Sinon, l'identifiant publicitaire n'est pas disponible. Tu peux changer ta réponse à tout moment dans Réglages › Confidentialité et sécurité › Suivi. Nous ne relions jamais tes données à celles d'autres entreprises à des fins publicitaires.</li>
     <li><strong>Aucune analyse ni rapport de plantage.</strong> Unity Analytics et les rapports de plantage et de performances d'Unity sont désactivés dans le jeu. Le logiciel Unity Gaming Services inclus dans cette version n'envoie aucune donnée de diagnostic ni mesure d'utilisation.</li>
   </ul>
 </section>
@@ -184,6 +192,10 @@ footer a { margin: 10px; }
     <li>Pour toute autre demande à ce sujet, écris à Unity : <a href="mailto:unity-player-login-privacy@unity3d.com">unity-player-login-privacy@unity3d.com</a>.</li>
     <li>Supprimer tes données dans HydroRivals (section 8) ne supprime pas ton Unity Player Account.</li>
   </ul>
+  <h3>Google (publicités récompensées)</h3>
+  <p>Google fournit les publicités récompensées et traite les informations décrites à la section 4 selon sa propre politique de confidentialité et ses propres conditions.</p>
+  <h3>Cloudflare (notre sous-traitant)</h3>
+  <p>Cloudflare exploite pour notre compte le relais qui transmet les confirmations publicitaires de Google à nos serveurs.</p>
   <h3>Les autres joueurs</h3>
   <p>Les autres joueurs voient ton pseudo, ton avatar, ton bateau et sa couleur dans les parties en ligne. Si tu as un compte connecté et que tu gagnes des parties en ligne, tout le monde peut voir ton pseudo, ton avatar, ton niveau et tes victoires comptabilisées dans le classement. Les invités n'apparaissent jamais dans le classement.</p>
   <p>Nous ne vendons pas tes données personnelles et ne les partageons pas avec des courtiers en données ni des annonceurs.</p>
@@ -193,6 +205,7 @@ footer a { margin: 10px; }
   <h2>6. Transferts internationaux</h2>
   <p>L'accord de traitement des données (Data Processing Addendum) d'Unity fait partie des conditions d'utilisation d'Unity, selon lesquelles nous utilisons Unity Gaming Services ; la société contractante est Unity Technologies SF (États-Unis). Pour les transferts de données personnelles hors de l'Espace économique européen, cet accord prévoit les clauses contractuelles types de la Commission européenne (2021), avec l'UK Addendum et les adaptations suisses. Tu peux le lire sur <a href="https://unity.com/legal/unity-data-processing-addendum-dpa">unity.com/legal/unity-data-processing-addendum-dpa</a>.</p>
   <p>Selon la liste des sous-traitants ultérieurs d'Unity, les services utilisés par le jeu fonctionnent sur Google Cloud Platform, dans un ou plusieurs de ces pays : Australie, Belgique, Brésil, Allemagne, Singapour, Taïwan et États-Unis. Logz.io traite les journaux de service de Lobby et Relay en Israël et aux États-Unis. Voir <a href="https://unity.com/legal/subprocessors">unity.com/legal/subprocessors</a>.</p>
+  <p>Google et Cloudflare peuvent traiter des données aux États-Unis et dans d'autres pays selon leurs propres conditions.</p>
 </section>
 
 <section>
@@ -211,6 +224,7 @@ footer a { margin: 10px; }
           <li>Lobby conserve ton ID joueur jusqu'à 30 jours dans ses journaux de service.</li>
           <li>Cloud Code conserve les données personnelles jusqu'à 30 jours.</li>
         </ul></td></tr>
+      <tr><td>Données des publicités récompensées</td><td>Tant que ton joueur existe : les dernières publicités confirmées (les 64 dernières, et toutes celles de la dernière heure, 256 au plus) et les codes des publicités récompensées (512 au plus). Sur ton appareil, 64 codes au plus de publicités en attente de confirmation.</td></tr>
       <tr><td>Marqueur de suppression</td><td>Supprimé automatiquement 30 jours après que nous avons confirmé la suppression du compte Unity de ton joueur. Il ne contient aucune donnée de progression ni de profil.</td></tr>
       <tr><td>Unity Player Account</td><td>Conservé par Unity selon sa propre politique, jusqu'à ce que tu le supprimes.</td></tr>
       <tr><td>Données sur ton appareil</td><td>Jusqu'à ce que tu supprimes le jeu ou tes données dans le jeu.</td></tr>
@@ -248,7 +262,7 @@ footer a { margin: 10px; }
     <li>de les recevoir dans un format portable (art. 20) ;</li>
     <li>de t'opposer à un traitement fondé sur nos intérêts légitimes (art. 21).</li>
   </ul>
-  <p>Dans le jeu, tu peux changer ton pseudo (une fois par jour) et ton avatar, jouer sans connecter de compte et supprimer tes données à tout moment (section 8). Pour toute autre demande, écris à <a href="mailto:hydrorivals@gmail.com">hydrorivals@gmail.com</a>.</p>
+  <p>Dans le jeu, tu peux changer ton pseudo (une fois par jour) et ton avatar, jouer sans connecter de compte, modifier ton consentement publicitaire dans <span class="ui">PARAMÈTRES</span> › <span class="ui">CONFIDENTIALITÉ PUB</span> et supprimer tes données à tout moment (section 8). Pour toute autre demande, écris à <a href="mailto:hydrorivals@gmail.com">hydrorivals@gmail.com</a>.</p>
   <p>Tu as aussi le droit d'introduire une réclamation auprès d'une autorité de contrôle (art. 77). En Belgique, il s'agit de l'Autorité de protection des données (Gegevensbeschermingsautoriteit) : <a href="https://www.dataprotectionauthority.be">www.dataprotectionauthority.be</a>.</p>
 </section>
 
@@ -264,7 +278,7 @@ footer a { margin: 10px; }
 
 <section>
   <h2>12. Modifications de cette politique</h2>
-  <p>Nous mettrons cette page à jour lorsque le jeu modifie les données qu'il traite, par exemple avant l'ajout de publicités, et changerons la date en haut de la page.</p>
+  <p>Nous mettrons cette page à jour lorsque le jeu modifie les données qu'il traite, par exemple si la façon d'afficher les publicités change, et changerons la date en haut de la page.</p>
 </section>
 
 <section>
